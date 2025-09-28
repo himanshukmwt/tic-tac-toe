@@ -1,0 +1,149 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+body{
+    background-color: #548687;
+    text-align: center;
+}
+
+ .container{
+    height:70vh;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+}
+.game {
+    height:60vmin;
+    width:60vmin;
+    gap:0.5rem;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+}
+.box {
+    height:18vh;
+    width:18vh;
+    border:none;
+    border-radius:1rem;
+    font-size:10vmin;
+    color:#b0314e;
+    background-color:#ffffc7;
+}
+
+
+
+
+#reset-btn,#new-btn{
+    padding:1rem;
+    border:none;
+    border-radius:1rem;
+    color:white;
+    background-color:#191913;
+    font-size:1.25rem;
+}
+#reset-btn:hover,#new-btn:hover {
+    background-color: #b4cb7c; 
+    color: black;
+}
+
+.msg-container{
+    height:100vmin;
+    display:flex;
+    justify-content: center;
+    align-items:center;
+    flex-direction: column;
+    gap:4rem;
+}
+
+#msg{
+    font-size:1.50rem;
+    color:#ffffc7;
+}
+
+.hide{
+    display:none;
+}  
+
+
+
+
+/* Small screens (mobile) */
+@media (max-width: 600px) {
+  .game {
+    width: 90vmin;
+    height: 90vmin;
+    display: flex;
+    flex-wrap: wrap;   
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;      
+  }
+
+  .box {
+    width: 28%; 
+    height:28%;      
+    font-size: 8vmin;
+  }
+
+  #reset-btn, #new-btn {
+    font-size: 1rem;
+    padding: 0.5rem 0.75rem;
+  }
+
+  #msg {
+    font-size: 1rem;
+  }
+}
+
+/* Medium screens (tablet) */
+@media (min-width: 601px) and (max-width: 1000px) {
+  .game {
+    width: 60vmin;
+    height: 60vmin;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+  }
+
+  .box {
+    width: 30%;
+    height:30%;
+    font-size: 9vmin;
+  }
+
+  #reset-btn, #new-btn {
+    font-size: 1.1rem;
+    padding: 0.8rem 1rem;
+  }
+
+  #msg {
+    font-size: 1.2rem;
+  }
+}
+
+
+/* Large screens (desktop) */
+@media (min-width: 1001px) and (max-width: 1200px) {
+  .game {
+    width: 75vmin;
+    height: 60vmin;
+    gap: 0.4rem;
+  }
+
+  .box {
+    width: 18vh;
+    height: 18vh;
+    font-size: 10vmin;
+  }
+
+  #reset-btn, #new-btn {
+    font-size: 1.25rem;
+    padding: 1rem;
+  }
+
+  #msg {
+    font-size: 1.5rem;
+  }
+}
